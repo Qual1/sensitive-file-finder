@@ -40,6 +40,7 @@ python3 sensitive_file_finder.py -u http://example.com --severity high
 ``bash
 python3 sensitive_file_finder.py -u http://example.com -o results.txt
 ``
+
   Flag          Option        Description
 🌐 -u          --url          Target base URL (for example, http://example.com)
 🧵 -t          --threads      Number of worker threads (default: 20)
