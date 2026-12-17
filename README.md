@@ -15,24 +15,31 @@ Status & Content Preview: Reports HTTP 200 (FOUND) and 403 (FORBIDDEN) responses
 Report Export: Optionally writes discovered findings and previews to a text file (-o).
 
 🛠️ Requirements
+
 🐍 Python: Python 3
+
 📦 Dependencies: requests, urllib3 (plus Python standard library modules argparse, sys, concurrent.futures, and datetime)
 
+```bash
 pip install -r requirements.txt
+```
 
 🚀 Usage
 
 Run a full scan, filter by minimum severity, or save results to a file:
 
 # Full scan across all severities
+```bash
 python3 sensitive_file_finder.py -u http://example.com
-
+```
 # Check critical and high severity paths only
+``bash
 python3 sensitive_file_finder.py -u http://example.com --severity high
-
+``
 # Save results to a text file
+``bash
 python3 sensitive_file_finder.py -u http://example.com -o results.txt
-
+``
   Flag          Option        Description
 🌐 -u          --url          Target base URL (for example, http://example.com)
 🧵 -t          --threads      Number of worker threads (default: 20)
