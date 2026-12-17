@@ -41,12 +41,12 @@ python3 sensitive_file_finder.py -u http://example.com --severity high
 python3 sensitive_file_finder.py -u http://example.com -o results.txt
 ``
 
-  Flag          Option        Description
-🌐 -u          --url          Target base URL (for example, http://example.com)
-🧵 -t          --threads      Number of worker threads (default: 20)
-🎯 --severity  --severity     Minimum severity to include: critical, high, medium, low, or all (default: all)
-⏱️ --timeout   --timeout      Request timeout in seconds (default: 10.0)
-💾 -o          --output       Save discovered findings to a text file
+| Flag         |   Option    |    Description
+🌐 -u         | --url       |    Target base URL (for example, http://example.com)
+🧵 -t         | --threads   |    Number of worker threads (default: 20)
+🎯 --severity | --severity  |    Minimum severity to include: critical, high, medium, low, or all (default: all)
+⏱️ --timeout  | --timeout   |    Request timeout in seconds (default: 10.0)
+💾 -o         | --output    |    Save discovered findings to a text file
 
 🔍 What It Looks For
 Severity          Examples
